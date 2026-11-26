@@ -34,6 +34,7 @@ brew "ykman"
 
 # Dev tools
 brew "ansible"
+brew "awscli"
 brew "azure-cli"
 brew "htop"
 brew "jq"
