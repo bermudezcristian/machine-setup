@@ -21,6 +21,7 @@ cask "android-studio"
 cask "docker-desktop"
 cask "ngrok"
 cask "postman"
+cask "session-manager-plugin"
 cask "vscodium"
 cask "zed"
 
