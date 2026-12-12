@@ -11,6 +11,7 @@ brew "nmap"
 # Terminal
 cask "manaflow-ai/cmux/cmux"
 cask "ghostty"
+cask "rex-app"
 
 # Browsers
 cask "firefox"
