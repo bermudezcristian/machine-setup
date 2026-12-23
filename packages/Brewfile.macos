@@ -19,6 +19,7 @@ cask "google-chrome"
 
 # Dev tools
 cask "android-studio"
+cask "azure-cli"
 cask "docker-desktop"
 cask "ngrok"
 cask "postman"
